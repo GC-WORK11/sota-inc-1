@@ -16,3 +16,12 @@ Rows land as lanes complete registered+high-passed scans with forensic gates. Up
 **Prometheus 2007-05-06 (n=235, 13.3h, fullres)** — replication attempt in independent data. Hostile-class result: ring-glow dominates (broad bright bands), apparent moon motion fast and curved (coarse centroid estimates 130-270+ px/hr, non-monotonic — consistent with near-encounter geometry). After high-pass preprocessing and bright-object-masked registration, detection population remains artifact-dominated: coherence-inflated peaks recur across segments with *opposite* angle assignments at identical positions — the signature of extended ring-edge residuals, not compact movers. The replication question in this sequence requires curved-track machinery the program has not yet built. Documented as the honest hard tier: rows like this are exactly why the taxonomy exists.
 
 **Pandora 2017 (n=92, seg0)** — honest negative, machinery-limit row: moon independently visible in hp frames (val 208-213) but no recovery. Root cause chain instructive: (1) registration contamination persisted because the saturated moon blob exceeded the 4000px compactness ceiling in the masker — one-line fix class; (2) deeper structural limit: sparse cadence (28min/frame) means the moon moves 40-65px BETWEEN frames — aperture overlap collapses and shift-stack SNR suffers structurally. Battery design law derived: dense cadence beats long span for fast movers; rows weighted accordingly.
+
+
+## Depth-floor honesty caveat (fleet law)
+
+Injection-ladder depth floors are ONLY valid on the noise class they were validated in. The moon-targeted high-background class showed inconsistent injection planting (null recovery at all magnitudes, unresolved) — no depth-floor numbers are shipped for those rows. The validated floors stand from the census-lane classes where injection closure exists (seq6-class z~2/frame invariant). The moon recoveries themselves empirically bound completeness at moon-class brightness — the battery measures what it measures, no more.
+
+**Aegaeon-2016 (n=122, 12.4h)** — attempted, honestly excluded: visually ring-plane (Saturn+rings fill frame); strongest detections sit ON the ring line with coherence capped at 0.75 — the predicted ring-line failure mode. Not a null, not a recovery: hostile geometry.
+
+**Pallene/Methone/Aegaeon short-arc sequences (~2h)** — unscorable geometry, excluded. Battery design law: short arcs can neither scan linearly nor subsegment usefully.
