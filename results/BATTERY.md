@@ -6,6 +6,7 @@ Contract: raw Cassini ISS frames in, no ephemeris anywhere, detection list out, 
 |---|------|-------|--------|-------------|-----------|---------|------|----------------|------------|
 | 0 | Prometheus | program original | 73 | dark-sky moon-adjacent | YES | exact | exact | 0 | blind recovery, zero human guidance — pf 0.92-0.96 vs noise ceiling 0.58-0.67 — original program result |
 | 2 | Anthe | 2009-01-17 | 40 | dark-sky inertial | **YES** (both independent subsegments) | consistent within 1-3px across segments | piecewise 0.34-2.4 units — nonlinear, full rate not reliably measured | 0 | visual+centroid verified compact mover; differential-motion discriminator PASSED vs field star; ephemeris cross-check pending — labeled candidate-class consistent with Anthe |
+| 3 | Janus | late-era (ts0 1517358528) | 59 | inertial/partial, extreme-rate class | **YES** | 3px | angle within 2°; rate at grid ceiling 481px/hr — truth faster (~1700px/hr apparent), needs curved linkage | 0 | flux-continuity PASSED 8 consecutive frames; single-segment; injection ladder pending — labeled validated-by-anatomy |
 | 1 | Janus | 2008-01-10 (~5.4h subsegment) | 94 (SUM2) | dark-sky inertial | **YES** | ~3-4px | 0.5-0.88 scan-units (nonlinear meander smears linear fit) | 0 | blind, pf 0.947, snr 30.8 — registration verified inertial |
 
 Rows land as lanes complete registered+high-passed scans with forensic gates. Update cadence: hourly until battery complete.
