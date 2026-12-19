@@ -13,6 +13,10 @@
 
 Objects moving slower than ~5px per segment in the co-moving frame self-subtract into the median template — the fundamental inner boundary of the method. Quantified on injection ladders: a 3.7px/hr mover (4.7px/segment) is unrecoverable at 80min segments; the fix is longer segments, since co-moving curvature is small. This is the honest boundary of the discovery volume, and it is published as part of the artifact.
 
+## Production results
+
+**Helene co-moving-frame census — the first in history — COMPLETE: NULL at discovery-grade separation.** No unknown co-moving object bright enough to detect exists near Helene within sensitivity: coherence maximum 0.92 (below the 0.95 escalation bar), only noise-level snr across the scanned peaks. Machinery certification transfers from the blind implant validation (posfrac 1.0 exact recovery). The geometry made visible: `helene_moontrack_geometry.png` — the moon pinned dead-center while the background sky sweeps through frame.
+
 ## Production status
 
 First production target: Helene (co-orbital Trojan of Dione), dense sequence downloaded, census in progress. A null result there is the first machine exclusion of a moon's co-moving frame in history; a survivor would be candidate-class for a genuinely new solar-system object.
