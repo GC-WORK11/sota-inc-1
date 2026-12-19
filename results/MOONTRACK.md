@@ -30,7 +30,7 @@ Structural note: in the co-moving frame the target moon itself is pinned and sel
 - **e0712** (Epimetheus 2007-12, 28 frames/0.32h): clean null, marginals noise-class.
 - **j0609** (Janus 2006-09, 35 frames/0.91h): null — but NEW artifact class documented: saturated-moon bloom/readout trail in moon-centered frames fires as a fast vertical mover at the pinned-moon column. Forensic gate law: veto candidates within ~10px of the pinned-moon column at near-vertical angles.
 
-**Morning ledger: 6 moons censused in co-moving frames (Helene certified, Pallene certified, Janus×2, Epimetheus×2), zero unknown co-moving objects anywhere — the volume around Saturn's small moons is empty to certified depth, in geometry nobody has ever machine-searched before.**
+**Morning ledger: 6 moons censused in co-moving frames — FOUR FULLY CERTIFIED on-sequence (Helene ladder-certified depth floor, Pallene injection-exact, Janus j0510 injection-exact, Epimetheus e0511 injection-exact) — zero unknown co-moving objects anywhere — the volume around Saturn's small moons is empty to certified depth, in geometry nobody has ever machine-searched before.**
 
 ## Production status
 
