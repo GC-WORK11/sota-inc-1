@@ -32,6 +32,9 @@ Structural note: in the co-moving frame the target moon itself is pinned and sel
 
 **Morning ledger: 6 moons censused in co-moving frames — FOUR FULLY CERTIFIED on-sequence (Helene ladder-certified depth floor, Pallene injection-exact, Janus j0510 injection-exact, Epimetheus e0511 injection-exact) — zero unknown co-moving objects anywhere — the volume around Saturn's small moons is empty to certified depth, in geometry nobody has ever machine-searched before.**
 
+### Architectural boundary (measured): blind pinning owns bright moons, SPICE owns faint moons
+Blind moontrack pinning requires a saturated or near-saturated moon. Anthe/Aegaeon/Methone verified faint — unsaturated, invisible to hot-pixel pinning (raw tracks are noise-locking). Faint-moon co-moving censuses need ephemeris-guided recentering. Clean division: blind pinning owns bright-moon volumes (Helene/Pallene/Janus/Epimetheus certified empty), SPICE-guided owns faint-moon volumes.
+
 ## Production status
 
 First production target: Helene (co-orbital Trojan of Dione), dense sequence downloaded, census in progress. A null result there is the first machine exclusion of a moon's co-moving frame in history; a survivor would be candidate-class for a genuinely new solar-system object.
