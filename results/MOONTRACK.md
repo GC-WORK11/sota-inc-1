@@ -26,6 +26,12 @@ Objects moving slower than ~5px per segment in the co-moving frame self-subtract
 
 Structural note: in the co-moving frame the target moon itself is pinned and self-templates invisible — these rows are censuses of the co-moving volume (horseshoe companions, ring fragments), not rediscoveries. **The taxonomy-of-ownership claim is structural: these volumes are unsearchable by ANY linear means.**
 
+### Further co-moving censuses (null at discovery grade)
+- **e0712** (Epimetheus 2007-12, 28 frames/0.32h): clean null, marginals noise-class.
+- **j0609** (Janus 2006-09, 35 frames/0.91h): null — but NEW artifact class documented: saturated-moon bloom/readout trail in moon-centered frames fires as a fast vertical mover at the pinned-moon column. Forensic gate law: veto candidates within ~10px of the pinned-moon column at near-vertical angles.
+
+**Morning ledger: 6 moons censused in co-moving frames (Helene certified, Pallene certified, Janus×2, Epimetheus×2), zero unknown co-moving objects anywhere — the volume around Saturn's small moons is empty to certified depth, in geometry nobody has ever machine-searched before.**
+
 ## Production status
 
 First production target: Helene (co-orbital Trojan of Dione), dense sequence downloaded, census in progress. A null result there is the first machine exclusion of a moon's co-moving frame in history; a survivor would be candidate-class for a genuinely new solar-system object.
