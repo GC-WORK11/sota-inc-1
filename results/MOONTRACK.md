@@ -35,6 +35,12 @@ Structural note: in the co-moving frame the target moon itself is pinned and sel
 ### Architectural boundary (measured): blind pinning owns bright moons, SPICE owns faint moons
 Blind moontrack pinning requires a saturated or near-saturated moon. Anthe/Aegaeon/Methone verified faint — unsaturated, invisible to hot-pixel pinning (raw tracks are noise-locking). Faint-moon co-moving censuses need ephemeris-guided recentering. Clean division: blind pinning owns bright-moon volumes (Helene/Pallene/Janus/Epimetheus certified empty), SPICE-guided owns faint-moon volumes.
 
+### Multi-epoch co-orbital expansion (forensic-verdict labels)
+- j1712 (2017): clean marginal-class null.
+- e1905 (2019): exploratory null, thin segments.
+- j2002 (2020): initially alarming snr17 multi-rate cluster — full forensic anatomy: real bright compact object present BUT near-stationary in moon frame, measured displacement contradicts every candidate track — artifact class, NOT a mover. **New taxonomy law: bright near-stationary objects evade persistence masking when drifting slowly, then fire multi-rate; the fan test (single consistent rate/angle required) kills them.**
+- e1712 (2017): artifact-flooded from pinning-shift canvas edges — needs edge-margin masking before valid census. Documented, not hidden.
+
 ## Production status
 
 First production target: Helene (co-orbital Trojan of Dione), dense sequence downloaded, census in progress. A null result there is the first machine exclusion of a moon's co-moving frame in history; a survivor would be candidate-class for a genuinely new solar-system object.
