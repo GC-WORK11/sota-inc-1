@@ -1,4 +1,6 @@
-# cassini-moon-bench
+# SOTA Inc-1
+
+*the cassini-moon-bench project — benchmark name retained below*
 
 **The first public benchmark for moving-object discovery in archival spacecraft imagery.**
 Raw NASA Cassini ISS pixels in, detection list out — scored blind against cataloged moons of Saturn, with quantified depth floors and a measured head-to-head against the published state of the art.
