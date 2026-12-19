@@ -25,3 +25,12 @@ Injection-ladder depth floors are ONLY valid on the noise class they were valida
 **Aegaeon-2016 (n=122, 12.4h)** — attempted, honestly excluded: visually ring-plane (Saturn+rings fill frame); strongest detections sit ON the ring line with coherence capped at 0.75 — the predicted ring-line failure mode. Not a null, not a recovery: hostile geometry.
 
 **Pallene/Methone/Aegaeon short-arc sequences (~2h)** — unscorable geometry, excluded. Battery design law: short arcs can neither scan linearly nor subsegment usefully.
+
+
+## Battery-design laws (measured, part of the artifact)
+
+1. **Density-first selection selects hostile geometry**: small moons live in/near the ring system, so dense moon-targeted sequences are almost always ring-plane. Dark-sky rediscovery rows need geometry-first selection: large moons off the ring plane, high ring-opening angles, or serendipitous movers in sky-class sequences.
+2. **Dense cadence beats long span** for fast movers: sparse cadence collapses aperture overlap frame-to-frame (Pandora negative).
+3. **rate × segment-length must keep the mover in-frame AND locally linear**: subsegment scoring geometry for nonlinear movers.
+4. **Fast-rate channels are inherently line-contaminated** in ring-adjacent data — elongation gate (2D second-moment ratio <1.5) mandatory.
+5. **Short arcs (~2h) are unscorable** either way: too short to subsegment, too curved for full-arc linear.
