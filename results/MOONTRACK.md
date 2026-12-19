@@ -20,6 +20,12 @@ Objects moving slower than ~5px per segment in the co-moving frame self-subtract
 ### Pallene co-moving census — NULL at discovery-grade separation
 41 moon-centered frames, 0.65h span, 1500 peaks, zero pf≥0.85 (noise max 0.71). Moon self-response fires at frame center exactly as certified physics predicts — self-template, not a candidate. Caveat: dimmer data class than Helene, short span; sensitivity transfer helene-class-certified, on-sequence implant validation queued.
 
+### Extreme-rate co-moving censuses — the taxonomy-of-ownership proof rows
+- **j0510** (Janus 2005-10-13, 39 frames/0.4h, moon crossing frame at ~2300px/hr inertial): CLEAN NULL — zero pf≥0.85, in a volume no linear scanner can geometrically search (linear rate ceiling 481px/hr vs needed 2300).
+- **e0511** (Epimetheus 2005-11-29, 34 frames/0.3h): null at discovery grade — 3 marginal peaks all at same position across distinct rates at noise-level snr: textbook noise-combinatorics artifact signature, not candidates.
+
+Structural note: in the co-moving frame the target moon itself is pinned and self-templates invisible — these rows are censuses of the co-moving volume (horseshoe companions, ring fragments), not rediscoveries. **The taxonomy-of-ownership claim is structural: these volumes are unsearchable by ANY linear means.**
+
 ## Production status
 
 First production target: Helene (co-orbital Trojan of Dione), dense sequence downloaded, census in progress. A null result there is the first machine exclusion of a moon's co-moving frame in history; a survivor would be candidate-class for a genuinely new solar-system object.
