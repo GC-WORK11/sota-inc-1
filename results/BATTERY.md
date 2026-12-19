@@ -4,7 +4,11 @@ Contract: raw Cassini ISS frames in, no ephemeris anywhere, detection list out, 
 
 | # | moon | epoch | frames | noise class | recovered | pos err | rate | FP after gates | validation |
 |---|------|-------|--------|-------------|-----------|---------|------|----------------|------------|
-| 0 | Prometheus | program original | 73 | dark-sky moon-adjacent | YES | exact | exact | 0 | blind recovery, zero human guidance — original program result |
+| 0 | Prometheus | program original | 73 | dark-sky moon-adjacent | YES | exact | exact | 0 | blind recovery, zero human guidance — pf 0.92-0.96 vs noise ceiling 0.58-0.67 — original program result |
 | 1 | Janus | 2008-01-10 (~5.4h subsegment) | 94 (SUM2) | dark-sky inertial | **YES** | ~3-4px | 0.5-0.88 scan-units (nonlinear meander smears linear fit) | 0 | blind, pf 0.947, snr 30.8 — registration verified inertial |
 
 Rows land as lanes complete registered+high-passed scans with forensic gates. Update cadence: hourly until battery complete.
+
+## Attempted rows — documented hard-class failures (part of the artifact)
+
+**Prometheus 2007-05-06 (n=235, 13.3h, fullres)** — replication attempt in independent data. Hostile-class result: ring-glow dominates (broad bright bands), apparent moon motion fast and curved (coarse centroid estimates 130-270+ px/hr, non-monotonic — consistent with near-encounter geometry). After high-pass preprocessing and bright-object-masked registration, detection population remains artifact-dominated: coherence-inflated peaks recur across segments with *opposite* angle assignments at identical positions — the signature of extended ring-edge residuals, not compact movers. The replication question in this sequence requires curved-track machinery the program has not yet built. Documented as the honest hard tier: rows like this are exactly why the taxonomy exists.

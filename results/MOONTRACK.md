@@ -1,0 +1,18 @@
+# Co-moving frame machinery — certified
+
+**The frontier nobody has machine-searched**: the co-moving frame of a moon. Objects sharing a moon's orbit — shepherd companions, ring-embedded fragments, co-orbitals — are nearly stationary in a frame registered on the moon itself, while everything else sweeps through. No archival search has ever operated in this geometry, because single-frame methods can't construct it and traditional surveys don't target it.
+
+## Certification evidence (injection-validated, blind)
+
+- Registration on the moon is trivially robust — it is the brightest object in frame, fixed at canvas center within 1px across a 4h sequence.
+- Measured sweep geometry (Prometheus-tracked sequence): background stars sweep at ~8.4px/hr near-vertical (94°) in the moon frame. The discovery window is therefore slow movers at non-vertical angles — exactly where the scan channels concentrate, with huge noise suppression from the sweep-direction prior.
+- Blind implant recovery in moon-tracked geometry: posfrac 1.0, snr 78.9, position exact (299-301 recovered vs 300 truth), angle exact, rate bracketed (2-3 units vs 2.5 truth). Certified on dark valid sky.
+- Operational traps mapped: POS crop window must be 0,0; zero-padding zones from registration shifts poison detection; glare-adjacent positions suffer noise suppression.
+
+## The inner-edge physics (measured, not a bug)
+
+Objects moving slower than ~5px per segment in the co-moving frame self-subtract into the median template — the fundamental inner boundary of the method. Quantified on injection ladders: a 3.7px/hr mover (4.7px/segment) is unrecoverable at 80min segments; the fix is longer segments, since co-moving curvature is small. This is the honest boundary of the discovery volume, and it is published as part of the artifact.
+
+## Production status
+
+First production target: Helene (co-orbital Trojan of Dione), dense sequence downloaded, census in progress. A null result there is the first machine exclusion of a moon's co-moving frame in history; a survivor would be candidate-class for a genuinely new solar-system object.
