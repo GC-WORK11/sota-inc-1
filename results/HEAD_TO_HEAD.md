@@ -39,5 +39,9 @@ Same implants, same 39 helene frames, both methods:
 | 5 DN | seen (10.3σ/frame median) | exact recovery |
 | 3 DN | marginal (6.3σ median) | exact recovery |
 | 1.5 DN | **zero frames at 5σ — invisible in ALL 39 frames** | **exact recovery: position, rate, angle exact, pf 1.00** |
+| 1.0 DN | invisible (5σ needs ~2.4 DN in this noise class) | **exact recovery pf 1.00 — CERTIFIED FLOOR** |
+| 0.8 DN | invisible | not recovered |
+
+**Certified depth floor: peak 1.0 DN — an object whose brightest pixel rises one count above background per frame. Measured depth gain over single-frame 5σ: ~2.4× in flux ≈ 1 magnitude over 39 frames.**
 
 At peak 1.5 DN the published-approach class sees nothing in any of the 39 frames; the machine recovers the object exactly. This is not a marginal gap — it is a class boundary.
