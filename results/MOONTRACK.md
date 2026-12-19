@@ -18,7 +18,7 @@ Objects moving slower than ~5px per segment in the co-moving frame self-subtract
 **Helene co-moving-frame census — the first in history — COMPLETE: NULL at discovery-grade separation.** No unknown co-moving object bright enough to detect exists near Helene within sensitivity: coherence maximum 0.92 (below the 0.95 escalation bar), only noise-level snr across the scanned peaks. Machinery certification transfers from the blind implant validation (posfrac 1.0 exact recovery). The geometry made visible: `helene_moontrack_geometry.png` — the moon pinned dead-center while the background sky sweeps through frame.
 
 ### Pallene co-moving census — NULL at discovery-grade separation
-41 moon-centered frames, 0.65h span, 1500 peaks, zero pf≥0.85 (noise max 0.71). Moon self-response fires at frame center exactly as certified physics predicts — self-template, not a candidate. Caveat: dimmer data class than Helene, short span; sensitivity transfer helene-class-certified, on-sequence implant validation queued.
+41 moon-centered frames, 0.65h span, 1500 peaks, zero pf≥0.85 (noise max 0.71). Moon self-response fires at frame center exactly as certified physics predicts — self-template, not a candidate. **Injection-certified on-sequence**: implant (peak15 rate5 ang30) recovered EXACT — position/rate/angle exact, snr 59.6, pf 0.95. Second certified co-moving census in program history, at its own measured depth.
 
 ### Extreme-rate co-moving censuses — the taxonomy-of-ownership proof rows
 - **j0510** (Janus 2005-10-13, 39 frames/0.4h, moon crossing frame at ~2300px/hr inertial): CLEAN NULL — zero pf≥0.85, in a volume no linear scanner can geometrically search (linear rate ceiling 481px/hr vs needed 2300).
