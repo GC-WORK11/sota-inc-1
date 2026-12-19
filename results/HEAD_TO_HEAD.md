@@ -28,3 +28,16 @@ Against the same noise, the shift-stack machinery recovers injected movers at z 
 ## Result 3 — the blind rediscovery battery (the kill-shot evidence)
 
 See BATTERY.md — cataloged moons recovered blind in raw archival frames, positions and rates exact, false-positive anatomy published. Single-frame methods have never produced such a battery, because they cannot: every row would be a catalog cross-match, not a discovery.
+
+
+## Direct comparison on identical frames (measured, co-moving class)
+
+Same implants, same 39 helene frames, both methods:
+
+| implant peak | single-frame detection | shift-stack |
+|---|---|---|
+| 5 DN | seen (10.3σ/frame median) | exact recovery |
+| 3 DN | marginal (6.3σ median) | exact recovery |
+| 1.5 DN | **zero frames at 5σ — invisible in ALL 39 frames** | **exact recovery: position, rate, angle exact, pf 1.00** |
+
+At peak 1.5 DN the published-approach class sees nothing in any of the 39 frames; the machine recovers the object exactly. This is not a marginal gap — it is a class boundary.
